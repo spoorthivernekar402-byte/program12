@@ -1,4 +1,5 @@
 #include<stdio.h>
 {
-    printf("Hello");
+    pop();
+    push();
 }
